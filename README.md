@@ -14,7 +14,7 @@
 
 Individual Project 1 Folder's URL: [https://github.com/jaisheng-ong/jaisheng-ong.github.io/tree/main](https://github.com/jaisheng-ong/jaisheng-ong.github.io/tree/main)
 
-Live Site Portfolio: https://jaisheng-ong.github.io/
+Live Site Portfolio: [https://jaisheng-ong.github.io/jaisheng-ong-portfolio-IP1/](https://jaisheng-ong.github.io/jaisheng-ong-portfolio-IP1/)
 
 ### General Requirements
 
